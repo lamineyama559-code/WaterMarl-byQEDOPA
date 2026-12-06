@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "qedopa_watermark",
+	"version": "${version}",
+	"name": "qedopa watermark",
+	"description": "HUD watermark: t.me/qeodpaVisuals / ping / fps",
+	"authors": [
+		"qeodpaVisuals"
+	],
+	"contact": {
+		"homepage": "https://t.me/qeodpaVisuals"
+	},
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.qedopa.watermark.QedopaWatermarkClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

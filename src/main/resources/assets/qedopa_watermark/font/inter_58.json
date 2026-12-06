@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "qedopa_watermark:inter.ttf",
+      "size": 5.8,
+      "oversample": 8.0,
+      "shift": [0.0, 0.0]
+    }
+  ]
+}
